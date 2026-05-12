@@ -1,0 +1,21 @@
+{
+  "name": "BMI 計算器",
+  "short_name": "BMI 計算器",
+  "description": "Ionic CDN 製作的 BMI 計算 Progressive Web App。在本機計算與儲存 BMI，瀏覽歷史紀錄（資料僅留在裝置）。",
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "theme_color": "#3880ff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": ".",
+  "start_url": ".",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "type": "image/png",
+      "sizes": "500x500",
+      "purpose": "any maskable"
+    }
+  ]
+}
